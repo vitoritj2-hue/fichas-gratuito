@@ -1,7 +1,8 @@
 {
-  "name": "fichas-transformar",
+  "name": "fichas-transformar-gratuito",
   "version": "1.0.0",
   "dependencies": {
     "@neondatabase/serverless": "^0.9.0"
-  }
+  },
+  "description": "Ficha de triagem do atendimento gratuito (tabelas g_)"
 }
