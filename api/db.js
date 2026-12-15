@@ -13,7 +13,7 @@ const sql = neon(process.env.DATABASE_URL);
 // Se o formulário ganhar um campo novo, ele precisa ser incluído aqui (senão a API responde 400).
 const CAMPOS = {
   fichas_triagem: [
-    'tipo', 'nome', 'nasc', 'cpf', 'tel', 'email', 'sexo', 'ecivil', 'cidade', 'queixa', 'terapia', 'med',
+    'tipo', 'nome', 'nasc', 'cpf', 'tel', 'email', 'sexo', 'ecivil', 'estado', 'cidade', 'queixa', 'terapia', 'med',
     'sintomas', 'religiao', 'renda', 'auxilio', 'motivacao', 'expectativa', 'assinatura_consentimento',
     'escola', 'reside', 'resp', 'parent', 'hist',
     'status', 'sessoes', 'devolutiva', 'obs', 'devolutivas', 'therapistId', 'preferenciaT', 'horarioPreferido',
@@ -21,7 +21,7 @@ const CAMPOS = {
   fichas_casal: [
     'p1_nome', 'p1_idade', 'p1_profissao', 'p1_telefone', 'p1_religiao', 'p1_ecivil',
     'p2_nome', 'p2_idade', 'p2_profissao', 'p2_telefone', 'p2_religiao', 'p2_ecivil',
-    'tempo_juntos', 'filhos', 'motivacao', 'conflitos', 'conflito_outro', 'ansiedade', 'depressao',
+    'tempo_juntos', 'estado', 'cidade', 'filhos', 'motivacao', 'conflitos', 'conflito_outro', 'ansiedade', 'depressao',
     'crises_emocionais', 'terapia_anterior', 'conexao_emocional', 'expectativas', 'dedicacao_p1', 'dedicacao_p2',
     'assinatura_consentimento', 'status', 'sessoes', 'therapistId', 'horarioPreferido',
   ],
