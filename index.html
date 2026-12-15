@@ -352,90 +352,6 @@ tr:hover td{background:rgba(255,255,255,.015)}
 @media(max-width:420px){.topbar{padding:0 12px;gap:8px}.topbar-user span{display:none}.metrics-row{grid-template-columns:1fr}.checkbox-group{grid-template-columns:1fr}.rel-hero{grid-template-columns:repeat(2,1fr)}.cal-day{min-height:46px;padding:3px}.day-event-pill{font-size:.52rem;padding:1px 3px}.notif-panel{right:8px;width:calc(100vw - 16px)}.cfg-panel{width:88vw}.search-row{flex-direction:column;align-items:stretch}.search-input-wrap{min-width:0}.data-card-header{flex-direction:column;align-items:flex-start}.et-header h2{font-size:1.5rem}}
 @media print{.topbar,.tabs-bar,.notif-panel,.save-indicator,.toast,.modal-overlay{display:none!important}.relatorio-grid{grid-template-columns:1fr!important}}
 
-/* ── Escolha de Terapeuta (visual alinhado à landing page) ── */
-#screen-escolha-terapeuta{flex-direction:column;background:#070d1a}
-#screen-escolha-terapeuta .triagem-header{background:#0a2029;border-bottom:1px solid rgba(255,255,255,.07)}
-.et-eyebrow{font-family:'DM Sans',sans-serif;font-size:.64rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#34d399;text-align:center;margin-top:22px}
-.et-header{padding:6px 20px 0;text-align:center}
-.et-header h2{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:400;color:#e8fbf7;margin-bottom:8px;letter-spacing:-.01em}
-.et-header p{font-family:'DM Sans',sans-serif;font-size:.82rem;color:#9cc3c4;margin-bottom:20px;font-weight:400}
-.et-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;padding:4px 24px 24px;overflow-y:auto}
-.et-card{background:#0c2630;border:1px solid rgba(255,255,255,.08);border-top:3px solid var(--tc,transparent);border-radius:20px;cursor:pointer;transition:all .35s cubic-bezier(.22,1,.36,1);display:flex;flex-direction:column;overflow:hidden;position:relative}
-.et-card:hover{border-color:rgba(255,255,255,.18);transform:translateY(-6px);box-shadow:0 24px 60px rgba(0,0,0,.45)}
-.et-card.selected{border-color:var(--tc,#34d399);box-shadow:0 0 0 1px var(--tc,#34d399),0 24px 60px rgba(52,211,153,.18)}
-.et-photo-wrap{width:100%;aspect-ratio:4/5;background:linear-gradient(135deg,var(--tc,#155e75),var(--tc2,#0a2029));position:relative;overflow:hidden;flex-shrink:0}
-.et-photo-wrap img{width:100%;height:100%;object-fit:cover;display:block}
-.et-photo-wrap .et-initials{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:3.4rem;font-weight:600;color:#fff}
-.et-photo-fade{position:absolute;left:0;right:0;bottom:0;height:60%;background:linear-gradient(to top,#0c2630 0%,rgba(12,38,48,.55) 45%,transparent 100%);pointer-events:none}
-.et-card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px}
-.et-info h4{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:600;color:#e8fbf7;margin-bottom:2px;line-height:1.2}
-.et-info p{font-family:'DM Sans',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#e8c97a}
-.et-bio{font-family:'DM Sans',sans-serif;font-size:.82rem;color:#9cc3c4;line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.et-bio.et-bio-expanded{display:block;-webkit-line-clamp:unset;overflow:visible}
-.et-bio-toggle{font-family:'DM Sans',sans-serif;background:none;border:none;color:#38bdf8;font-size:.74rem;font-weight:600;cursor:pointer;padding:0;margin-top:-4px;text-align:left}
-.et-bio-toggle:hover{color:#34d399}
-.et-tags{display:flex;flex-wrap:wrap;gap:6px}
-.et-tag{font-family:'DM Sans',sans-serif;background:rgba(52,211,153,.08);color:#34d399;border-radius:50px;padding:3px 11px;font-size:.68rem;font-weight:500;border:1px solid rgba(52,211,153,.2)}
-.et-choose-btn{font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,var(--tc,#38bdf8),var(--tc2,#34d399));color:#fff;border:none;padding:11px 0;border-radius:50px;font-size:.82rem;font-weight:600;cursor:pointer;transition:all .3s;margin-top:6px}
-.et-choose-btn:hover{transform:translateY(-1px);box-shadow:0 8px 28px rgba(52,211,153,.3)}
-.et-loading{text-align:center;padding:40px;color:#9cc3c4;font-family:'DM Sans',sans-serif;font-size:.85rem}
-.et-filters{padding:0 24px 4px;display:flex;flex-direction:column;gap:14px}
-.et-search-wrap{position:relative;max-width:340px}
-.et-search-wrap svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#7fa6ab;pointer-events:none}
-.et-search-wrap input{width:100%;background:#0c2630;border:1px solid rgba(255,255,255,.1);border-radius:50px;padding:10px 16px 10px 38px;color:#e8fbf7;font-family:'DM Sans',sans-serif;font-size:.82rem;outline:none;transition:border-color .2s}
-.et-search-wrap input:focus{border-color:#38bdf8}
-.et-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.et-chips-label{font-family:'DM Sans',sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#7fa6ab;margin-right:2px}
-.et-chip{font-family:'DM Sans',sans-serif;background:#0c2630;color:#9cc3c4;border:1px solid rgba(255,255,255,.1);border-radius:50px;padding:7px 14px;font-size:.76rem;font-weight:500;cursor:pointer;transition:all .15s}
-.et-chip:hover{border-color:#38bdf8;color:#e8fbf7}
-.et-chip.on{background:rgba(52,211,153,.14);border-color:#34d399;color:#34d399}
-.et-chip-limpar{background:transparent;border-style:dashed}
-.et-count{font-family:'DM Sans',sans-serif;font-size:.74rem;color:#9cc3c4;min-height:1em}
-.et-search-wrap input::placeholder{color:#7fa6ab}
-.et-empty{text-align:center;padding:40px 24px;color:#9cc3c4;font-family:'DM Sans',sans-serif;font-size:.85rem}
-
-/* ── Linhas por especialidade (estilo Netflix) ── */
-.et-rows{display:flex;flex-direction:column;gap:32px;padding:6px 0 28px;overflow-y:auto;overflow-x:hidden}
-.et-row-title{font-family:'DM Sans',sans-serif;font-size:1.02rem;font-weight:700;color:#e8fbf7;padding:0 24px;margin-bottom:12px;letter-spacing:-.005em;display:flex;align-items:baseline;gap:8px}
-.et-row-title .et-row-count{font-size:.68rem;font-weight:500;color:#7fa6ab}
-.et-row-scroll{display:flex;gap:16px;overflow-x:auto;overflow-y:hidden;padding:4px 24px 14px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-.et-row-scroll::-webkit-scrollbar{height:6px}
-.et-row-scroll::-webkit-scrollbar-track{background:transparent}
-.et-row-scroll::-webkit-scrollbar-thumb{background:rgba(255,255,255,.14);border-radius:10px}
-.et-row-track{position:relative}
-.et-row-scroll{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%)}
-.et-row-nav{position:absolute;top:50%;transform:translateY(-6px);width:38px;height:38px;border-radius:50%;background:rgba(10,16,30,.82);border:1px solid rgba(255,255,255,.14);color:#e8fbf7;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:5;opacity:0;transition:opacity .25s,background .2s;backdrop-filter:blur(4px)}
-.et-row:hover .et-row-nav{opacity:1}
-.et-row-nav:hover{background:rgba(10,16,30,.95)}
-.et-row-nav.et-row-nav-prev{left:6px}
-.et-row-nav.et-row-nav-next{right:6px}
-.et-row-nav[disabled]{opacity:0!important;pointer-events:none}
-.et-row-scroll .et-card{flex:0 0 222px;scroll-snap-align:start}
-.et-row-scroll .et-card:hover{transform:translateY(-4px) scale(1.015)}
-
-@media(max-width:600px){
-  .et-grid{grid-template-columns:repeat(2,1fr);gap:12px;padding:4px 14px 20px}
-  .et-filters{padding:0 14px 4px}
-  .et-footer{flex-direction:column}
-  .et-card{border-radius:14px}
-  .et-card:hover{transform:none}
-  .et-card-body{padding:10px 10px 12px;gap:6px}
-  .et-photo-wrap .et-initials{font-size:2rem}
-  .et-info h4{font-size:.94rem;line-height:1.15}
-  .et-info p{font-size:.58rem;letter-spacing:.5px}
-  .et-bio{font-size:.68rem;line-height:1.4;-webkit-line-clamp:2}
-  .et-bio-toggle{font-size:.62rem}
-  .et-tags{gap:4px}
-  .et-tag{font-size:.56rem;padding:2px 8px}
-  .et-choose-btn{font-size:.66rem;padding:8px 0;letter-spacing:0}
-  .et-rows{gap:24px;padding:4px 0 20px}
-  .et-row-title{padding:0 14px;font-size:.88rem;margin-bottom:8px}
-  .et-row-scroll{gap:10px;padding:4px 14px 12px}
-  .et-row-nav{display:none}
-  .et-row-scroll .et-card{flex-basis:150px;border-radius:14px}
-  .et-row-scroll .et-card:hover{transform:none}
-}
-@media(max-width:360px){.et-grid{gap:8px;padding:4px 10px 16px}.et-card-body{padding:8px 8px 10px}.et-row-scroll .et-card{flex-basis:132px}}
 </style>
 </head>
 <body>
@@ -534,60 +450,6 @@ tr:hover td{background:rgba(255,255,255,.015)}
 </div>
 
 <!-- TRIAGEM -->
-
-  <div class="screen" id="screen-escolha-terapeuta">
-    <div class="triagem-header">
-      <button class="back-btn" onclick="voltarDaEscolha()">←</button>
-      <span class="tipo-pill" id="et-tipo-pill">Individual</span>
-    </div>
-    <div class="et-eyebrow">Sua Jornada de Cuidado</div>
-    <div class="et-header">
-      <h2>Escolha seu <em style="font-style:italic;background:linear-gradient(135deg,#38bdf8,#34d399);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">terapeuta</em></h2>
-      <p>A seleção de um terapeuta é obrigatória para continuar.</p>
-    </div>
-    <div class="et-filters">
-      <div class="et-search-wrap">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-        <input type="text" id="et-search" placeholder="O que você precisa? Ex: infantil, mulheres, dependência química...">
-      </div>
-      <div id="et-chips" style="display:flex;flex-direction:column;gap:10px">
-        <div class="et-chips" id="et-gen" style="display:none"></div>
-        <div class="et-chips" id="et-subs" style="display:none"></div>
-      </div>
-      <div class="et-count" id="et-count" aria-live="polite"></div>
-    </div>
-    <div class="et-rows" id="et-rows">
-      <div style="text-align:center;padding:30px;color:#9cc3c4;font-family:'DM Sans',sans-serif;font-size:.82rem">⏳ Carregando terapeutas...</div>
-    </div>
-    <div class="et-grid" id="et-grid" style="display:none"></div>
-    <div class="et-empty" id="et-empty" style="display:none">Nenhum terapeuta encontrado com esse termo.</div>
-  </div>
-
-  <div class="screen" id="screen-escolha-horario">
-    <div class="triagem-header">
-      <button class="back-btn" onclick="voltarDaEscolhaHorario()">←</button>
-      <h2>Escolha um Horário</h2>
-      <span class="tipo-pill" id="eh-tipo-pill">Individual</span>
-    </div>
-    <div class="triagem-body">
-      <div style="margin-bottom:18px">
-        <strong id="eh-terapeuta-nome" style="font-size:.92rem"></strong>
-        <div style="font-size:.78rem;color:var(--text2);margin-top:4px">Selecione o dia e horário de sua preferência. A confirmação final fica a cargo da nossa equipe.</div>
-      </div>
-      <div id="eh-slots"></div>
-      <button class="submit-btn" id="eh-continuar-btn" onclick="confirmarHorario()" disabled style="opacity:.5;cursor:not-allowed">Continuar</button>
-    </div>
-  </div>
-
-  <div class="modal-overlay" id="horario-overlay" onclick="if(event.target===this)fecharHorarioTerapeuta()">
-    <div class="modal" style="max-width:420px;padding:20px">
-      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
-        <h3 id="horario-nome" style="font-size:1rem;font-weight:700">Horário disponível</h3>
-        <button class="modal-close" onclick="fecharHorarioTerapeuta()">✕</button>
-      </div>
-      <div id="horario-conteudo"></div>
-    </div>
-  </div>
 
 <div id="screen-triagem" class="screen" style="background:var(--bg)">
   <div class="triagem-header">
@@ -889,7 +751,7 @@ const db = {
   }),
 };
 
-let currentTipo='adulto';let selectedTherapistId=null;let selectedTherapistNome='';let selectedHorarioDia=null;let selectedHorarioSlot=null;let selectedHorarioLabel='';
+let currentTipo='adulto';
 
 function gv(id){const el=document.getElementById(id);return el?el.value.trim():'';}
 function markErr(id){const el=document.getElementById(id);if(el)el.classList.add('field-error');}
@@ -907,14 +769,7 @@ function goToTriagem(tipo){
 function selecionarTipoAdulto(tipo){currentTipo=tipo==='casal'?'casal':'adulto';document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById('screen-apresentacao').classList.add('active');document.getElementById('apres-tipo-pill').textContent=tipo==='casal'?'Casal':'Individual';}
 function voltarDaApresentacao(){if(currentTipo==='infantil'){goHome();}else{document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById('screen-tipo-adulto').classList.add('active');}}
 function voltarDaTriagem(){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById('screen-apresentacao').classList.add('active');}
-function avancarTriagem(){
-  const pill=document.getElementById('et-tipo-pill');
-  if(pill)pill.textContent=currentTipo==='casal'?'Casal':currentTipo==='infantil'?'Infantil':'Individual';
-  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
-  const et=document.getElementById('screen-escolha-terapeuta');
-  if(et){et.classList.add('active');carregarTerapeutas();}
-  else{_irParaTriagem();}
-}
+function avancarTriagem(){_irParaTriagem();} // ficha gratuita: sem escolha de terapeuta; a atribuição é feita depois, no painel
 function toggleDotsMenu(){const m=document.getElementById('dots-menu');m.style.display=m.style.display==='block'?'none':'block';}
 function closeDotsMenu(){const m=document.getElementById('dots-menu');if(m)m.style.display='none';}
 document.addEventListener('click',e=>{if(!e.target.closest('#dots-btn')&&!e.target.closest('#dots-menu'))closeDotsMenu();});
@@ -981,54 +836,6 @@ function getSintomas(cid){return Array.from(document.querySelectorAll('#'+cid+' 
 
 // ══ SUBMIT ══
 
-function voltarDaEscolha(){
-  selectedTherapistId=null;selectedTherapistNome='';selectedHorarioDia=null;selectedHorarioSlot=null;selectedHorarioLabel='';
-  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
-  document.getElementById('screen-apresentacao').classList.add('active');
-}
-
-function confirmarEscolhaTerapeuta(id,nome){
-  if(!id){alert('Por favor, selecione um terapeuta para continuar.');return;}
-  selectedTherapistId=id;
-  selectedTherapistNome=nome||'';
-  selectedHorarioDia=null;selectedHorarioSlot=null;selectedHorarioLabel='';
-  const t=todosTerapeutas.find(x=>x.id===id);
-  const disp=parseDisp(t&&t.disponibilidade);
-  const temHorarios=Object.values(disp).some(s=>Array.isArray(s)&&s.length>0);
-  if(t&&temHorarios){abrirEscolhaHorario(t,selectedTherapistNome);}
-  else{_irParaTriagem();}
-}
-function abrirEscolhaHorario(t,nomeExibido){
-  document.getElementById('eh-terapeuta-nome').textContent='Horários de '+(nomeExibido||t.nome);
-  const pill=document.getElementById('eh-tipo-pill');if(pill)pill.textContent=currentTipo==='casal'?'Casal':currentTipo==='infantil'?'Infantil':'Individual';
-  const wd=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
-  const disp=parseDisp(t.disponibilidade);
-  const diasAtivos=Object.entries(disp).filter(([d,sl])=>Array.isArray(sl)&&sl.length>0).sort((a,b)=>+a[0]-+b[0]);
-  const wrap=document.getElementById('eh-slots');
-  wrap.innerHTML=diasAtivos.map(([d,slots])=>'<div style="margin-bottom:18px"><div style="font-size:.74rem;font-weight:700;color:var(--text);margin-bottom:8px">'+escHtml(wd[+d])+'</div><div style="display:flex;flex-wrap:wrap;gap:8px">'
-    +slots.map((sl,i)=>'<button type="button" class="eh-slot-btn" onclick="selecionarHorarioSlot(this,\''+escJs(wd[+d])+'\',\''+escJs(sl.ini)+'–'+escJs(sl.fim)+'\')" style="padding:8px 14px;border-radius:8px;border:1px solid var(--border2);background:var(--bg3);color:var(--text2);font-size:.78rem;cursor:pointer;transition:all .2s">'+escHtml(sl.ini)+'–'+escHtml(sl.fim)+'</button>').join('')
-    +'</div></div>').join('')
-    +(t.disp_obs?'<div style="margin-top:4px;font-size:.74rem;color:var(--text3);font-style:italic">'+escHtml(t.disp_obs)+'</div>':'');
-  const cBtn=document.getElementById('eh-continuar-btn');cBtn.disabled=true;cBtn.style.opacity='.5';cBtn.style.cursor='not-allowed';
-  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
-  document.getElementById('screen-escolha-horario').classList.add('active');
-}
-function selecionarHorarioSlot(btn,diaLabel,horaLabel){
-  document.querySelectorAll('.eh-slot-btn').forEach(b=>{b.style.background='var(--bg3)';b.style.borderColor='var(--border2)';b.style.color='var(--text2)';});
-  btn.style.background='rgba(56,189,248,.12)';btn.style.borderColor='var(--blue)';btn.style.color='var(--blue)';
-  selectedHorarioLabel=diaLabel+' '+horaLabel;
-  const cBtn=document.getElementById('eh-continuar-btn');
-  cBtn.disabled=false;cBtn.style.opacity='1';cBtn.style.cursor='pointer';
-}
-function confirmarHorario(){
-  if(!selectedHorarioLabel)return;
-  _irParaTriagem();
-}
-function voltarDaEscolhaHorario(){
-  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
-  document.getElementById('screen-escolha-terapeuta').classList.add('active');
-}
-
 function _irParaTriagem(){
   document.getElementById('form-adulto').style.display=currentTipo==='adulto'?'block':'none';
   document.getElementById('form-infantil').style.display=currentTipo==='infantil'?'block':'none';
@@ -1036,272 +843,6 @@ function _irParaTriagem(){
   document.getElementById('tipo-badge').textContent=currentTipo==='adulto'?'Individual':currentTipo==='infantil'?'Infantil':'Casal';
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
   document.getElementById('screen-triagem').classList.add('active');
-}
-
-let todosTerapeutas=[];
-
-async function carregarTerapeutas(){
-  const rows=document.getElementById('et-rows');
-  rows.innerHTML='<div class="et-loading">⏳ Carregando terapeutas...</div>';
-  try{
-    const [rTerapeutas,rCargas]=await Promise.all([
-      fetch('/api/db',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'select',table:'terapeutas',orderField:'nome',order:'asc'})}),
-      fetch('/api/db',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'therapistLoad'})})
-    ]);
-    const{data,error}=await rTerapeutas.json();
-    if(error||!data){rows.innerHTML='<div class="et-loading">Não foi possível carregar os terapeutas.</div>';return;}
-    let cargaPorId={};
-    try{
-      const cargaJson=await rCargas.json();
-      if(cargaJson&&cargaJson.data){cargaJson.data.forEach(c=>{cargaPorId[c.therapistId]=parseInt(c.cnt)||0;});}
-    }catch(e){/* se falhar, segue sem ranking (carga=0 pra todos) */}
-    const parseCategorias=v=>{
-      if(typeof v==='string'&&v.trim()){try{v=JSON.parse(v);}catch(e){v=null;}}
-      if(Array.isArray(v))return v.filter(Boolean).map(x=>String(x).trim());
-      if(v&&typeof v==='object')return Object.keys(v);
-      return[];
-    };
-    const CAT_LEGACY={'Infantil':'Atendimento infantil'};
-    const temCategoria=(t,nome)=>parseCategorias(t.categorias).map(c=>CAT_LEGACY[c]||c).includes(nome);
-    let ativos=data.filter(t=>!t.bloqueado&&t.nome&&t.nivel&&String(t.nivel)!=='0');
-    if(currentTipo==='infantil')ativos=ativos.filter(t=>temCategoria(t,'Atendimento infantil'));
-    else if(currentTipo==='casal')ativos=ativos.filter(t=>temCategoria(t,'Atendimento de casal'));
-    if(!ativos.length){
-      const msg=currentTipo==='infantil'?'Nenhum terapeuta com atendimento infantil disponível no momento.':currentTipo==='casal'?'Nenhum terapeuta com atendimento de casal disponível no momento.':'Nenhum terapeuta disponível no momento.';
-      rows.innerHTML='<div class="et-loading">'+escHtml(msg)+'</div>';
-      return;
-    }
-    const SUBCAT_ORDEM=['Depressão e ansiedade','Luto e perdas','Dependência química','Trauma','Autoestima','Conflitos familiares','Dependência emocional','Propósito e identidade','Abuso'];
-    const parseArr=v=>{if(Array.isArray(v))return v;if(typeof v==='string'&&v.trim()){try{const p=JSON.parse(v);return Array.isArray(p)?p:(p&&typeof p==='object'?Object.values(p).flat():[]);}catch(e){return[];}}return[];};
-    todosTerapeutas=ativos.map(t=>{
-      let sub=parseArr(t.subcategorias);
-      if(!sub.length)sub=parseArr(t.especialidades); // compatibilidade com dados antigos ainda não resalvos
-      sub=[...new Set(sub.filter(Boolean).map(x=>String(x).trim()))];
-      return Object.assign({},t,{_esp:sub,_carga:cargaPorId[t.id]||0});
-    });
-    // Ranking justo: menos pacientes ativos primeiro, mais pacientes por último
-    todosTerapeutas.sort((a,b)=>a._carga-b._carga||a.nome.localeCompare(b.nome,'pt-BR'));
-    filtroGenero='';filtroSubs.clear();
-    renderFiltros();
-    renderTerapeutas();
-  }catch(e){rows.innerHTML='<div class="et-loading">Erro ao carregar terapeutas.</div>';console.error(e);}
-}
-
-function criarCardTerapeuta(t){
-  const esp=t._esp;
-  const nomeExibido=(t.nomeExibicao&&t.nomeExibicao.trim())?t.nomeExibicao.trim():t.nome;
-  const tags=esp.slice(0,3).map(e=>'<span class="et-tag">'+escHtml(e)+'</span>').join('');
-  const initials=nomeExibido.split(' ').map(w=>w[0]).slice(0,2).join('').toUpperCase();
-  const foto=t.foto?'<img src="'+escHtml(t.foto)+'" alt="'+escHtml(nomeExibido)+'"><div class="et-photo-fade"></div>'
-    :'<div class="et-initials">'+escHtml(initials)+'</div>';
-  const div=document.createElement('div');
-  div.className='et-card';
-  div.dataset.tid=t.id;
-  if(t.corCard) div.style.setProperty('--tc',t.corCard);
-  if(t.corCard2) div.style.setProperty('--tc2',t.corCard2);
-  div.onclick=()=>selecionarTerapeutaCard(t.id,nomeExibido);
-  div.innerHTML='<div class="et-photo-wrap">'+foto+'</div>'
-    +'<div class="et-card-body">'
-    +'<div class="et-info"><h4>'+(t.iconeAbordagem?escHtml(t.iconeAbordagem)+' ':'')+escHtml(nomeExibido)+'</h4><p>'+(escHtml(t.esp)||escHtml(t.formacao)||'Terapeuta')+'</p></div>'
-    +(t.bio?'<div class="et-bio">'+escHtml(t.bio)+'</div><button class="et-bio-toggle" style="display:none">Ver mais</button>':'')
-    +(tags?'<div class="et-tags">'+tags+'</div>':'')
-    +'<button class="et-choose-btn et-btn-horario" style="background:transparent;border:1px solid var(--border2);color:var(--text2)">🗓 Horário disponível</button>'
-    +'<button class="et-choose-btn">Escolher este terapeuta ›</button>'
-    +'</div>';
-  div.querySelector('.et-btn-horario').onclick=(e)=>{e.stopPropagation();abrirHorarioTerapeuta(t,nomeExibido);};
-  div.querySelector('.et-choose-btn:not(.et-btn-horario)').onclick=(e)=>{e.stopPropagation();confirmarEscolhaTerapeuta(t.id,nomeExibido);};
-  const toggleBtn=div.querySelector('.et-bio-toggle');
-  if(toggleBtn){
-    toggleBtn.onclick=(e)=>{
-      e.stopPropagation();
-      const bioEl=div.querySelector('.et-bio');
-      const expandido=bioEl.classList.toggle('et-bio-expanded');
-      toggleBtn.textContent=expandido?'Ver menos':'Ver mais';
-    };
-  }
-  return div;
-}
-
-function criarLinhaTerapeutas(titulo,lista){
-  const row=document.createElement('div');
-  row.className='et-row';
-  const h=document.createElement('div');
-  h.className='et-row-title';
-  h.innerHTML=escHtml(titulo)+'<span class="et-row-count">'+lista.length+'</span>';
-  const scroll=document.createElement('div');
-  scroll.className='et-row-scroll';
-  lista.forEach(t=>scroll.appendChild(criarCardTerapeuta(t)));
-  const prev=document.createElement('button');
-  prev.type='button';prev.className='et-row-nav et-row-nav-prev';prev.setAttribute('aria-label','Rolar para a esquerda');
-  prev.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>';
-  const next=document.createElement('button');
-  next.type='button';next.className='et-row-nav et-row-nav-next';next.setAttribute('aria-label','Rolar para a direita');
-  next.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>';
-  const passo=()=>Math.round(scroll.clientWidth*0.85);
-  prev.onclick=()=>scroll.scrollBy({left:-passo(),behavior:'smooth'});
-  next.onclick=()=>scroll.scrollBy({left:passo(),behavior:'smooth'});
-  const atualizarNav=()=>{
-    const max=scroll.scrollWidth-scroll.clientWidth;
-    prev.disabled=scroll.scrollLeft<=4;
-    next.disabled=scroll.scrollLeft>=max-4;
-  };
-  scroll.addEventListener('scroll',atualizarNav,{passive:true});
-  const track=document.createElement('div');
-  track.className='et-row-track';
-  track.appendChild(prev);
-  track.appendChild(scroll);
-  track.appendChild(next);
-  row.appendChild(h);
-  row.appendChild(track);
-  requestAnimationFrame(atualizarNav);
-  window.addEventListener('resize',atualizarNav);
-  return row;
-}
-
-function finalizarRenderCards(){
-  document.querySelectorAll('.et-card').forEach(div=>{
-    const bioEl=div.querySelector('.et-bio');
-    const toggleBtn=div.querySelector('.et-bio-toggle');
-    if(bioEl&&toggleBtn&&bioEl.scrollHeight>bioEl.clientHeight+1){
-      toggleBtn.style.display='block';
-    }
-  });
-  if(selectedTherapistId){
-    document.querySelectorAll('.et-card[data-tid="'+escHtml(selectedTherapistId)+'"]').forEach(c=>c.classList.add('selected'));
-  }
-}
-
-// ── Filtros da escolha de terapeuta: gênero do terapeuta e subcategorias ──
-let filtroGenero='';const filtroSubs=new Set();
-const SUBCATS_FILTRO=['Depressão e ansiedade','Luto e perdas','Dependência química','Trauma','Autoestima','Conflitos familiares','Dependência emocional','Propósito e identidade','Abuso'];
-function normGenero(g){const x=String(g||'').trim().toLowerCase();if(/^(f|fem|feminino|mulher)$/.test(x))return'Feminino';if(/^(m|masc|masculino|homem)$/.test(x))return'Masculino';return'';}
-function filtrosAtivos(){return !!(filtroGenero||filtroSubs.size);}
-function limparFiltros(){filtroGenero='';filtroSubs.clear();const b=document.getElementById('et-search');if(b)b.value='';renderFiltros();renderTerapeutas();}
-function renderFiltros(){
-  const gen=document.getElementById('et-gen'),subs=document.getElementById('et-subs');
-  if(!gen||!subs)return;
-  const tem={Feminino:0,Masculino:0};
-  todosTerapeutas.forEach(t=>{const g=normGenero(t.genero);if(g)tem[g]++;});
-  // só mostra o filtro de gênero quando já há terapeutas com o gênero informado (senão pareceria quebrado)
-  const op=[['','Todos']];if(tem.Feminino)op.push(['Feminino','Mulheres']);if(tem.Masculino)op.push(['Masculino','Homens']);
-  gen.style.display=(tem.Feminino||tem.Masculino)?'':'none';
-  gen.innerHTML='<span class="et-chips-label">Terapeuta</span>'+op.map(([v,l])=>'<button type="button" class="et-chip'+(filtroGenero===v?' on':'')+'" aria-pressed="'+(escHtml(filtroGenero===v))+'" data-g="'+escHtml(v)+'">'+escHtml(l)+'</button>').join('');
-  // só mostra as áreas que algum terapeuta atende
-  const ex=SUBCATS_FILTRO.filter(c=>todosTerapeutas.some(t=>(t._esp||[]).includes(c)));
-  subs.style.display=ex.length?'':'none';
-  subs.innerHTML='<span class="et-chips-label">Áreas</span>'+ex.map(c=>'<button type="button" class="et-chip'+(filtroSubs.has(c)?' on':'')+'" aria-pressed="'+escHtml(filtroSubs.has(c))+'" data-s="'+escHtml(c)+'">'+escHtml(c)+'</button>').join('')+(filtrosAtivos()?'<button type="button" class="et-chip et-chip-limpar" data-limpar="1">Limpar filtros</button>':'');
-}
-
-function renderTerapeutas(){
-  const grid=document.getElementById('et-grid');
-  const rows=document.getElementById('et-rows');
-  const empty=document.getElementById('et-empty');
-  const termo=(document.getElementById('et-search')?.value||'').trim().toLowerCase();
-  const filtrados=todosTerapeutas.filter(t=>{
-    if(filtroGenero&&normGenero(t.genero)!==filtroGenero) return false;
-    // várias áreas ativas = o terapeuta precisa atender todas (vai afunilando)
-    if(filtroSubs.size&&![...filtroSubs].every(c=>(t._esp||[]).includes(c))) return false;
-    if(!termo) return true;
-    const campos=[t.nome,t.nomeExibicao,t.esp,t.formacao,t.bio].filter(Boolean).join(' ').toLowerCase();
-    const campoTags=t._esp.join(' ').toLowerCase();
-    return campos.includes(termo)||campoTags.includes(termo);
-  });
-
-  const cnt=document.getElementById('et-count');
-  if(cnt)cnt.textContent=(termo||filtrosAtivos())?filtrados.length+(filtrados.length===1?' terapeuta encontrado':' terapeutas encontrados'):'';
-  if(!filtrados.length){
-    grid.innerHTML='';grid.style.display='none';
-    rows.innerHTML='';rows.style.display='none';
-    empty.innerHTML=(termo||filtrosAtivos())?'Nenhum terapeuta encontrado com esses filtros.<br><button type="button" class="et-chip et-chip-limpar" style="margin-top:12px" onclick="limparFiltros()">Limpar filtros</button>':'Nenhum terapeuta encontrado com esse termo.';
-    empty.style.display='block';
-    return;
-  }
-  empty.style.display='none';
-
-  if(termo||filtroSubs.size||currentTipo==='infantil'||currentTipo==='casal'){
-    // Busca ou áreas ativas, ou atendimento infantil/casal: mostra grade simples, sem agrupar por tópico
-    rows.style.display='none';rows.innerHTML='';
-    grid.style.display='';
-    grid.innerHTML='';
-    filtrados.forEach(t=>grid.appendChild(criarCardTerapeuta(t)));
-    finalizarRenderCards();
-    return;
-  }
-
-  // Adulto individual, sem busca: navegação por linhas de subcategoria (estilo Netflix)
-  grid.style.display='none';grid.innerHTML='';
-  rows.style.display='';
-  rows.innerHTML='';
-
-  // Só entram linhas para as subcategorias oficiais abaixo — qualquer tag antiga/
-  // personalizada que não bata com essa lista é ignorada (sem linha "Outras").
-  const SUBCAT_ORDEM=['Depressão e ansiedade','Luto e perdas','Dependência química','Trauma','Autoestima','Conflitos familiares','Dependência emocional','Propósito e identidade','Abuso'];
-  const porEspecialidade={};
-  filtrados.forEach(t=>{
-    (t._esp||[]).forEach(e=>{
-      const chave=(e||'').trim();
-      if(!SUBCAT_ORDEM.includes(chave)) return;
-      if(!porEspecialidade[chave]) porEspecialidade[chave]=[];
-      porEspecialidade[chave].push(t);
-    });
-  });
-
-  const especialidadesOrdenadas=SUBCAT_ORDEM.filter(c=>porEspecialidade[c]&&porEspecialidade[c].length);
-
-  if(!especialidadesOrdenadas.length){
-    empty.style.display='block';
-    return;
-  }
-
-  especialidadesOrdenadas.forEach(esp=>{
-    rows.appendChild(criarLinhaTerapeutas(esp,porEspecialidade[esp]));
-  });
-  finalizarRenderCards();
-}
-
-document.addEventListener('DOMContentLoaded',()=>{
-  const searchInput=document.getElementById('et-search');
-  if(searchInput) searchInput.addEventListener('input',()=>{renderFiltros();renderTerapeutas();});
-  const chips=document.getElementById('et-chips');
-  if(chips) chips.addEventListener('click',e=>{
-    const b=e.target.closest('button');if(!b)return;
-    if(b.dataset.limpar){limparFiltros();return;}
-    if('g' in b.dataset)filtroGenero=b.dataset.g;
-    else if('s' in b.dataset){const c=b.dataset.s;if(filtroSubs.has(c))filtroSubs.delete(c);else filtroSubs.add(c);}
-    renderFiltros();renderTerapeutas();
-  });
-});
-
-function parseDisp(v){
-  if(v&&typeof v==='object'&&!Array.isArray(v))return v;
-  if(typeof v==='string'&&v.trim()){try{const p=JSON.parse(v);return(p&&typeof p==='object'&&!Array.isArray(p))?p:{};}catch(e){}}
-  return{};
-}
-function abrirHorarioTerapeuta(t,nomeExibido){
-  document.getElementById('horario-nome').textContent='🗓 Horário de '+(nomeExibido||t.nome);
-  const wd=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
-  const disp=parseDisp(t.disponibilidade);
-  const diasAtivos=Object.entries(disp).filter(([d,s])=>Array.isArray(s)&&s.length>0).sort((a,b)=>+a[0]-+b[0]);
-  const conteudo=document.getElementById('horario-conteudo');
-  conteudo.innerHTML=diasAtivos.length
-    ?'<div style="display:flex;flex-direction:column;gap:10px">'
-      +diasAtivos.map(([d,slots])=>'<div style="display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border)">'
-        +'<span style="font-size:.78rem;font-weight:700;color:var(--text);min-width:70px;flex-shrink:0">'+escHtml(wd[+d])+'</span>'
-        +'<div style="display:flex;flex-wrap:wrap;gap:5px">'
-        +slots.map(s=>'<span style="font-size:.72rem;padding:3px 10px;border-radius:50px;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.2);color:var(--blue)">'+escHtml(s.ini)+'–'+escHtml(s.fim)+'</span>').join('')
-        +'</div></div>').join('')
-      +(t.disp_obs?'<div style="margin-top:10px;font-size:.74rem;color:var(--text3);font-style:italic">'+escHtml(t.disp_obs)+'</div>':'')
-      +'</div>'
-    :'<div style="padding:10px 0;font-size:.8rem;color:var(--text3)">Sem disponibilidade cadastrada no momento.</div>';
-  document.getElementById('horario-overlay').classList.add('open');
-}
-function fecharHorarioTerapeuta(){
-  document.getElementById('horario-overlay').classList.remove('open');
-}
-function selecionarTerapeutaCard(id,nome){
-  document.querySelectorAll('.et-card').forEach(c=>c.classList.remove('selected'));
-  document.querySelectorAll('.et-card[data-tid="'+id+'"]').forEach(c=>c.classList.add('selected'));
-  selectedTherapistId=id;selectedTherapistNome=nome;
 }
 
 async function submitTriagem(){
@@ -1314,7 +855,7 @@ async function submitTriagem(){
     if(hasErr){banner.style.display='block';document.querySelector('.field-error')?.scrollIntoView({behavior:'smooth',block:'center'});return;}
     banner.style.display='none';btn.disabled=true;btn.textContent='Enviando...';
     const conflitos=Array.from(document.querySelectorAll('#c-conflitos input:checked')).map(c=>c.value);
-    const data={p1_nome:(gv('c-p1-nome')+' '+gv('c-p1-sobrenome')).trim(),p1_idade:gv('c-p1-idade'),p1_profissao:gv('c-p1-profissao'),p1_telefone:gv('c-p1-tel'),p1_religiao:gv('c-p1-religiao'),p1_ecivil:gv('c-p1-ecivil'),p2_nome:(gv('c-p2-nome')+' '+gv('c-p2-sobrenome')).trim(),p2_idade:gv('c-p2-idade'),p2_profissao:gv('c-p2-profissao'),p2_telefone:gv('c-p2-tel'),p2_religiao:gv('c-p2-religiao'),p2_ecivil:gv('c-p2-ecivil'),tempo_juntos:gv('c-tempo'),filhos:gv('c-filhos'),motivacao:gv('c-motivacao'),conflitos:JSON.stringify(conflitos),conflito_outro:gv('c-conflito-outro'),ansiedade:gv('c-ansiedade'),depressao:gv('c-depressao'),crises_emocionais:gv('c-crises'),terapia_anterior:gv('c-terapia'),conexao_emocional:gv('c-conexao'),expectativas:gv('c-expectativas'),dedicacao_p1:gv('c-ded-p1'),dedicacao_p2:gv('c-ded-p2'),assinatura_consentimento:gv('consent-signature'),status:'espera',sessoes:0,therapistId:selectedTherapistId,horarioPreferido:selectedHorarioLabel||''};
+    const data={p1_nome:(gv('c-p1-nome')+' '+gv('c-p1-sobrenome')).trim(),p1_idade:gv('c-p1-idade'),p1_profissao:gv('c-p1-profissao'),p1_telefone:gv('c-p1-tel'),p1_religiao:gv('c-p1-religiao'),p1_ecivil:gv('c-p1-ecivil'),p2_nome:(gv('c-p2-nome')+' '+gv('c-p2-sobrenome')).trim(),p2_idade:gv('c-p2-idade'),p2_profissao:gv('c-p2-profissao'),p2_telefone:gv('c-p2-tel'),p2_religiao:gv('c-p2-religiao'),p2_ecivil:gv('c-p2-ecivil'),tempo_juntos:gv('c-tempo'),filhos:gv('c-filhos'),motivacao:gv('c-motivacao'),conflitos:JSON.stringify(conflitos),conflito_outro:gv('c-conflito-outro'),ansiedade:gv('c-ansiedade'),depressao:gv('c-depressao'),crises_emocionais:gv('c-crises'),terapia_anterior:gv('c-terapia'),conexao_emocional:gv('c-conexao'),expectativas:gv('c-expectativas'),dedicacao_p1:gv('c-ded-p1'),dedicacao_p2:gv('c-ded-p2'),assinatura_consentimento:gv('consent-signature'),status:'espera',sessoes:0};
     const{data:res,error}=await db.from('fichas_casal').insert(data).select().single();
     btn.disabled=false;btn.textContent='Enviar Ficha de Triagem';
     if(error){console.error(error);showToast('Erro ao enviar. Tente novamente.');return;}
@@ -1325,8 +866,8 @@ async function submitTriagem(){
   if(errors.length){banner.style.display='block';document.querySelector('.field-error,.field-error-group')?.scrollIntoView({behavior:'smooth',block:'center'});return;}
   banner.style.display='none';btn.disabled=true;btn.textContent='Enviando...';
   let d;
-  if(currentTipo==='adulto'){d={tipo:'Adulto',nome:(gv('a-nome')+' '+gv('a-sobrenome')).trim(),nasc:gv('a-nasc'),cpf:gv('a-cpf'),tel:gv('a-tel'),email:gv('a-email'),sexo:gv('a-sexo'),ecivil:gv('a-ecivil'),cidade:gv('a-cidade'),queixa:gv('a-queixa'),terapia:gv('a-terapia'),med:gv('a-med'),sintomas:JSON.stringify(getSintomas('a-sintomas')),religiao:gv('a-religiao'),renda:gv('a-renda'),auxilio:gv('a-auxilio'),motivacao:gv('a-motivacao'),expectativa:gv('a-expectativa'),assinatura_consentimento:gv('consent-signature'),status:'espera',sessoes:0,devolutiva:'',obs:'',devolutivas:{},therapistId:selectedTherapistId,preferenciaT:selectedTherapistNome,horarioPreferido:selectedHorarioLabel||''};}
-  else{d={tipo:'Infantil',nome:(gv('i-nome')+' '+gv('i-sobrenome')).trim(),nasc:gv('i-nasc'),sexo:gv('i-sexo'),escola:gv('i-escola'),reside:gv('i-reside'),cidade:gv('i-cidade'),resp:gv('i-resp'),parent:gv('i-parent'),tel:gv('i-tel'),email:gv('i-email'),queixa:gv('i-queixa'),hist:gv('i-hist'),sintomas:JSON.stringify(getSintomas('i-sintomas')),religiao:gv('i-religiao'),renda:gv('i-renda'),auxilio:gv('i-auxilio'),motivacao:gv('i-motivacao'),expectativa:gv('i-expectativa'),assinatura_consentimento:gv('consent-signature'),status:'espera',sessoes:0,devolutiva:'',obs:'',devolutivas:{},therapistId:selectedTherapistId,preferenciaT:selectedTherapistNome,horarioPreferido:selectedHorarioLabel||''};}
+  if(currentTipo==='adulto'){d={tipo:'Adulto',nome:(gv('a-nome')+' '+gv('a-sobrenome')).trim(),nasc:gv('a-nasc'),cpf:gv('a-cpf'),tel:gv('a-tel'),email:gv('a-email'),sexo:gv('a-sexo'),ecivil:gv('a-ecivil'),cidade:gv('a-cidade'),queixa:gv('a-queixa'),terapia:gv('a-terapia'),med:gv('a-med'),sintomas:JSON.stringify(getSintomas('a-sintomas')),religiao:gv('a-religiao'),renda:gv('a-renda'),auxilio:gv('a-auxilio'),motivacao:gv('a-motivacao'),expectativa:gv('a-expectativa'),assinatura_consentimento:gv('consent-signature'),status:'espera',sessoes:0,devolutiva:'',obs:'',devolutivas:{}};}
+  else{d={tipo:'Infantil',nome:(gv('i-nome')+' '+gv('i-sobrenome')).trim(),nasc:gv('i-nasc'),sexo:gv('i-sexo'),escola:gv('i-escola'),reside:gv('i-reside'),cidade:gv('i-cidade'),resp:gv('i-resp'),parent:gv('i-parent'),tel:gv('i-tel'),email:gv('i-email'),queixa:gv('i-queixa'),hist:gv('i-hist'),sintomas:JSON.stringify(getSintomas('i-sintomas')),religiao:gv('i-religiao'),renda:gv('i-renda'),auxilio:gv('i-auxilio'),motivacao:gv('i-motivacao'),expectativa:gv('i-expectativa'),assinatura_consentimento:gv('consent-signature'),status:'espera',sessoes:0,devolutiva:'',obs:'',devolutivas:{}};}
   const{data:res,error}=await db.from('fichas_triagem').insert(d).select().single();
   btn.disabled=false;btn.textContent='Enviar Ficha de Triagem';
   if(error){console.error(error);showToast('Erro ao enviar. Tente novamente.');return;}
